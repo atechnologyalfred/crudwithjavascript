@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>card</title>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-[#93BFC7] ">
+  <div class="bg-white h-screen  w-[90%] mx-auto">
+        <div class="w-full px-2 py-10 bg-[#93BFC7] text-center text-white text-4xl">DESIGN CHAT</div>
+
+    
+    <div    class="  p-4 flex flex-col mx-auto md:flex-row flex-none flex-wrap flex gap-[1rem] items-center  w-[70%]">
+      <div class="font-bold md:w-[90%] w-[90%] flex bg-stone-300 p-4">
+        <span class="flex-1">Contents</span>
+        <span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </span>
+      </div>
+     
+    <!-- UI -->
+      <ul id="show-ui" class="w-[70%]">
+
+
+      </ul>
+    </div>
+
+
+     <form id="submit-btn" class="absolute bottom-[1.6rem] w-[86%] flex">
+        <input type="text" class="border w-full rounded border-stone-200 focus:outline-[#93BFC7] py-1 px-4"
+          placeholder="enter your text here" />
+        <button type="submit" id="btn" class=" text-4xl cursor-pointer bg-white text-[#16a34a]">ADD</button>
+        </form>
+
+    </div>
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
